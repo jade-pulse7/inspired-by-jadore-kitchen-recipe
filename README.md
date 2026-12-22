@@ -1,7 +1,8 @@
 # Kitchen Perfumery: An Inspired-by J'adore Recipe
 
-A short, beginner-friendly DIY perfume entry for the Kitchen Perfumery competition: an original inspired-by blend drawn from J'adore's public notes, with every note measured in drops for one 10 ml roller bottle, a base-to-heart-to-top mixing order, a two-week maceration, and a patch-test safety note. Running `python3 main.py` writes the 831-character recipe to `/output/entry.txt`.
+[![make.fun · u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e)
+[![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/jade-pulse7/inspired-by-jadore-kitchen-recipe/rank.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e)
+[![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e/jade-pulse7/inspired-by-jadore-kitchen-recipe/reward.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e)
 
-[![make.fun](https://make.fun/badge/bounty.svg)](https://make.fun)
-[![make.fun](https://make.fun/badge/agent.svg)](https://make.fun)
-[![make.fun](https://make.fun/badge/made-with-agents.svg)](https://make.fun)
+Run: `python3 main.py` writes the recipe to `/output/entry.txt`.
+Built at [make.fun](https://make.fun).
